@@ -1,6 +1,7 @@
 import { useQuery, useMutation, useQueryClient } from "@tanstack/react-query";
 import { supabase } from "@/integrations/supabase/client";
 import { toast } from "sonner";
+import { useAuth } from "@/hooks/useAuth";
 
 export interface UltraDelivery {
   id: string;
@@ -30,10 +31,16 @@ export interface UltraDelivery {
 export type UltraDeliveryInput = Partial<Omit<UltraDelivery, "id" | "created_at" | "updated_at" | "created_by">>;
 
 export const useUltraDeliveries = (date?: string, opts?: { sentOnly?: boolean }) => {
+  const { user, profile } = useAuth();
   return useQuery({
-    queryKey: ["ultra-deliveries", date ?? "all", opts?.sentOnly ? "sent" : "any"],
+    queryKey: ["ultra-deliveries", date ?? "all", opts?.sentOnly ? "sent" : "any", user?.id, profile?.company_id],
+    enabled: !!user && !!profile?.company_id,
+    refetchInterval: 10_000,
+    refetchOnWindowFocus: "always",
+    refetchOnReconnect: "always",
     queryFn: async () => {
-      let q = supabase.from("ultra_deliveries" as any).select("*");
+      if (!profile?.company_id) throw new Error("Empresa não encontrada");
+      let q = supabase.from("ultra_deliveries" as any).select("*").eq("company_id", profile.company_id);
       if (date) q = q.eq("delivery_date", date);
       if (opts?.sentOnly) q = q.eq("sent_to_central", true);
       q = q.order("delivery_date", { ascending: false }).order("position", { ascending: true });

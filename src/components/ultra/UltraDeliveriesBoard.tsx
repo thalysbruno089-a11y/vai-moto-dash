@@ -471,7 +471,7 @@ export const UltraDeliveriesBoard = ({
   const today = format(new Date(), "yyyy-MM-dd");
   const [selectedDate, setSelectedDate] = useState(today);
   const [selectedMotoboyId, setSelectedMotoboyId] = useState("");
-  const { data: deliveries = [], isLoading } = useUltraDeliveries(selectedDate, { sentOnly });
+  const { data: deliveries = [], isLoading, isError, isFetching, refetch } = useUltraDeliveries(selectedDate, { sentOnly });
   const { data: motoboys = [] } = useMotoboys();
   const createMut = useCreateUltraDelivery();
   const updateMut = useUpdateUltraDelivery();
@@ -729,7 +729,15 @@ export const UltraDeliveriesBoard = ({
       )}
 
       {/* Rows */}
-      {isLoading ? (
+      {isError ? (
+        <div role="alert" className="py-8 text-center space-y-3">
+          <p className="text-destructive">Não foi possível carregar o relatório desta data.</p>
+          <p className="text-sm text-muted-foreground">Confira sua conexão e tente novamente. Se persistir, saia e entre na sua conta.</p>
+          <Button variant="outline" onClick={() => void refetch()} disabled={isFetching}>
+            {isFetching ? "Carregando..." : "Tentar novamente"}
+          </Button>
+        </div>
+      ) : isLoading ? (
         <div className="text-center py-8 text-muted-foreground">Carregando...</div>
       ) : filteredDeliveries.length === 0 ? (
         <Card><CardContent className="py-10 text-center text-muted-foreground">
