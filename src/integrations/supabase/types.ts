@@ -26,6 +26,7 @@ export type Database = {
           id: string
           source: string
         }
+        ComputedFields: never
         Insert: {
           available_balance?: number
           bill_id?: string | null
@@ -75,6 +76,7 @@ export type Database = {
           notes: string | null
           paid_month: string
         }
+        ComputedFields: never
         Insert: {
           amount: number
           bill_id: string
@@ -120,6 +122,7 @@ export type Database = {
           paid_at: string
           paid_month: string
         }
+        ComputedFields: never
         Insert: {
           amount?: number | null
           bill_id: string
@@ -166,6 +169,7 @@ export type Database = {
           notes: string | null
           taken_at: string
         }
+        ComputedFields: never
         Insert: {
           amount: number
           bill_id: string
@@ -210,6 +214,7 @@ export type Database = {
           vale_amount: number | null
           value: number
         }
+        ComputedFields: never
         Insert: {
           category_id?: string | null
           company_id: string
@@ -301,6 +306,7 @@ export type Database = {
           tem_comprovante: boolean
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           company_id?: string | null
           comprovante_ok?: boolean
@@ -373,6 +379,7 @@ export type Database = {
           transaction_date: string
           type: string
         }
+        ComputedFields: never
         Insert: {
           amount: number
           client_id?: string | null
@@ -414,6 +421,7 @@ export type Database = {
           updated_at: string
           value: number
         }
+        ComputedFields: never
         Insert: {
           category_id?: string | null
           company_id: string
@@ -465,6 +473,7 @@ export type Database = {
           type: Database["public"]["Enums"]["flow_type"]
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           company_id: string
           created_at?: string
@@ -508,6 +517,7 @@ export type Database = {
           status: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           amount?: number
           client_id: string
@@ -549,6 +559,7 @@ export type Database = {
           phone: string | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           address?: string | null
           company_id: string
@@ -586,6 +597,7 @@ export type Database = {
           name: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -612,6 +624,7 @@ export type Database = {
           record_label: string | null
           table_name: string
         }
+        ComputedFields: never
         Insert: {
           company_id: string
           deleted_at?: string
@@ -644,6 +657,7 @@ export type Database = {
           user_id: string
           username: string
         }
+        ComputedFields: never
         Insert: {
           company_id: string
           created_at?: string
@@ -691,6 +705,7 @@ export type Database = {
           receipt_path: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           amount: number
           company_id: string
@@ -737,6 +752,7 @@ export type Database = {
           price: number
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           company_id: string
           price: number
@@ -782,6 +798,7 @@ export type Database = {
           tem_comprovante: boolean
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           company_id?: string | null
           comprovante_ok?: boolean
@@ -851,6 +868,7 @@ export type Database = {
           payment_date: string
           payment_type: string
         }
+        ComputedFields: never
         Insert: {
           amount: number
           company_id: string
@@ -902,6 +920,7 @@ export type Database = {
           type: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           company_id: string
           created_at?: string
@@ -948,6 +967,7 @@ export type Database = {
           month: number
           year: number
         }
+        ComputedFields: never
         Insert: {
           company_id: string
           created_at?: string | null
@@ -991,6 +1011,7 @@ export type Database = {
           pix_amount: number
           shift: string | null
         }
+        ComputedFields: never
         Insert: {
           amount?: number
           cash_amount?: number
@@ -1040,6 +1061,7 @@ export type Database = {
           updated_at: string
           weekly_payment: number | null
         }
+        ComputedFields: never
         Insert: {
           address?: string | null
           company_id: string
@@ -1099,6 +1121,7 @@ export type Database = {
           updated_at: string
           value: number
         }
+        ComputedFields: never
         Insert: {
           category: string
           company_id: string
@@ -1149,6 +1172,7 @@ export type Database = {
           status: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           color: string
           company_id: string
@@ -1198,6 +1222,7 @@ export type Database = {
           plate: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           company_id: string
           created_at?: string
@@ -1237,6 +1262,7 @@ export type Database = {
           updated_at: string
           value: number
         }
+        ComputedFields: never
         Insert: {
           client_id?: string | null
           company_id: string
@@ -1298,6 +1324,7 @@ export type Database = {
           updated_at: string
           value: number
         }
+        ComputedFields: never
         Insert: {
           company_id: string
           created_at?: string
@@ -1349,6 +1376,7 @@ export type Database = {
           role: Database["public"]["Enums"]["user_role"]
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           avatar_url?: string | null
           company_id?: string | null
@@ -1391,6 +1419,7 @@ export type Database = {
           status: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           called_at?: string | null
           company_id: string
@@ -1439,6 +1468,7 @@ export type Database = {
           changed_at: string
           id: number
         }
+        ComputedFields: never
         Insert: {
           changed_at?: string
           id?: number
@@ -1462,6 +1492,7 @@ export type Database = {
           updated_at: string
           value: number
         }
+        ComputedFields: never
         Insert: {
           client_id: string
           company_id: string
@@ -1535,6 +1566,7 @@ export type Database = {
           tem_comprovante: boolean
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           company_id?: string | null
           comprovante_ok?: boolean
@@ -1604,6 +1636,7 @@ export type Database = {
           motoboy_name: string
           report_id: string
         }
+        ComputedFields: never
         Insert: {
           company_id: string
           count: number
@@ -1650,6 +1683,7 @@ export type Database = {
           saved_by: string | null
           total: number
         }
+        ComputedFields: never
         Insert: {
           company_id: string
           id?: string
@@ -1701,6 +1735,7 @@ export type Database = {
           tem_receita: boolean
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           company_id?: string | null
           created_at?: string
@@ -1765,6 +1800,7 @@ export type Database = {
           role: Database["public"]["Enums"]["fuel_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           id?: string
           role: Database["public"]["Enums"]["fuel_role"]
@@ -1787,6 +1823,7 @@ export type Database = {
           week_end: string
           week_start: string
         }
+        ComputedFields: never
         Insert: {
           company_id: string
           created_at?: string
@@ -1820,10 +1857,10 @@ export type Database = {
       [_ in never]: never
     }
     Functions: {
-      fuel_admin: { Args: never; Returns: boolean }
-      fuel_company: { Args: never; Returns: string }
+      fuel_admin: { Args: Record<PropertyKey, never>; Returns: boolean }
+      fuel_company: { Args: Record<PropertyKey, never>; Returns: string }
       fuel_rider_details: {
-        Args: never
+        Args: Record<PropertyKey, never>
         Returns: {
           id: string
           name: string
@@ -1833,9 +1870,9 @@ export type Database = {
           status: Database["public"]["Enums"]["status_type"]
         }[]
       }
-      get_user_company_id: { Args: never; Returns: string }
+      get_user_company_id: { Args: Record<PropertyKey, never>; Returns: string }
       get_user_role: {
-        Args: never
+        Args: Record<PropertyKey, never>
         Returns: Database["public"]["Enums"]["user_role"]
       }
       has_company_access: {
@@ -1846,11 +1883,20 @@ export type Database = {
         Args: { r: Database["public"]["Enums"]["fuel_role"] }
         Returns: boolean
       }
-      is_full_queue_staff: { Args: never; Returns: boolean }
-      queue_call_next: { Args: never; Returns: string }
-      queue_finish_current: { Args: never; Returns: string }
+      is_full_queue_staff: {
+        Args: Record<PropertyKey, never>
+        Returns: boolean
+      }
+      queue_call_next: { Args: Record<PropertyKey, never>; Returns: string }
+      queue_finish_current: {
+        Args: Record<PropertyKey, never>
+        Returns: string
+      }
       queue_return_called: { Args: { p_entry_id: string }; Returns: undefined }
-      queue_save_and_reset: { Args: never; Returns: string }
+      queue_save_and_reset: {
+        Args: Record<PropertyKey, never>
+        Returns: string
+      }
     }
     Enums: {
       flow_type: "revenue" | "expense"
